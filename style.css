@@ -1,0 +1,31 @@
+body {
+  background-color: #ececec;
+  color: #000000;
+}
+
+header {
+  display: block;
+  justify-content: stretch;
+  flex-direction: row;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item-container {
+  max-width: 300px;
+  min-width: 300px;
+}
+
+.pikedeximg {
+  background-color: #f2f2f2;
+  max-width: 173px;
+  max-height: 173px;
+}
+
+.badge {
+  color: #000000;
+}
