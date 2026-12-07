@@ -184,6 +184,7 @@ let getData = async () => {
     let parsed_data = data.results;
     // * seperate HTML elements from data fetching
     render(parsed_data);
+        showMorePokemon();
     return parsed_data;
   } catch (err) {
     handleError(err);
@@ -203,7 +204,7 @@ let pokemonData = async (specificURL) => {
     let pokemon = data;
     // * seperate HTML elements from data fetching
     console.log(pokemon);
-      showMorePokemon();
+   
     return pokemon;
   } catch (err) {
     console.log(err);
