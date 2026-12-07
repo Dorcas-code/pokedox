@@ -161,7 +161,7 @@ function showMorePokemon() {
   }
 
   displayedCount = end;
-  countElem.textContent = displayedCount;
+
   loadMoreButton.disabled = displayedCount >= pokemon.length;
 }
 
