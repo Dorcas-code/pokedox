@@ -22,6 +22,10 @@
 //  .then() = “run this later with the result.”
 // For cleaner looking code
 let url = "https://pokeapi.co/api/v2/pokemon?limit=100000&offset=0/";
+const loadMoreButton = document.getElementById("load-more");
+const pageSize = 9;
+let pokemon = [];
+let displayedCount = 0;
 
 let wrongUrl = "httcps://prismix.dev/api/v1/stat_baruses";
 
@@ -146,6 +150,20 @@ function render(data) {
   });
 }
 
+function showMorePokemon() {
+  const end = Math.min(displayedCount + pageSize, pokemon.length);
+
+  for (let i = displayedCount; i < end; i++) {
+    const row = document.createElement("p");
+    row.textContent = pokemon[i].name;
+    container.appendChild(row);
+  }
+
+  displayedCount = end;
+  countElem.textContent = displayedCount;
+  loadMoreButton.disabled = displayedCount >= pokemon.length;
+}
+
 function handleError(err) {
   console.error(err);
   let error_container = document.querySelector(".error-panel");
@@ -181,10 +199,11 @@ let pokemonData = async (specificURL) => {
     let data = await res.json();
     // * jsonify the promise
     // * this return a promise too so need to add await too
-    let parsed_data = data;
+    let pokemon = data;
     // * seperate HTML elements from data fetching
-    console.log(data);
-    return parsed_data;
+    console.log(pokemon);
+      showMorePokemon();
+    return pokemon;
   } catch (err) {
     console.log(err);
   }
@@ -219,4 +238,7 @@ function getPokemonTypeColor(typeName) {
   if (!typeName) return "#68A090"; // fallback color
   return typeColors[typeName.toLowerCase()] || "#68A090";
 }
+
+loadMoreButton.addEventListener("click", showMorePokemon);
+loadPokemon();
 
