@@ -126,7 +126,7 @@ function render(data) {
     h3Name.className = "card-title text-primary";
     h3Name.textContent = element.name;
     let p = document.createElement("p");
-    p.className = "card-subtitle mb-2 text-body-secondary";
+    p.className = "card-subtitle mb-2 text-body-secondary fw-bold";
     p.textContent = `stat_barus: ${element.id}`;
     let badge = document.createElement("p");
     badge.className = "badge  badge-pill";
