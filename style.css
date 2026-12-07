@@ -32,9 +32,10 @@ main {
 
 
 #load-more {
-  width: calc((100% / 3) - 8px);
+  width: calc((100%) - 8px);
   padding: 16px;
-  background-color: white;
+      background-color: #30a7d7;
+    color: #fff;
   border: none;
   cursor: pointer;
   transition: all 200ms ease-in-out;
