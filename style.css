@@ -32,8 +32,8 @@ main {
 
 
 #load-more {
-  width: calc((100%) - 8px);
-  min-width:330px;
+  width:300px;
+  min-width:300px;
   padding: 16px;
       background-color: #30a7d7 !important;
     color: #fff !important;
@@ -44,6 +44,8 @@ main {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.15rem;
+  margin:10px;
+  margin-bottom:30px;
 }
 
 #load-more:not([disabled]):hover {
