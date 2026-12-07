@@ -117,7 +117,7 @@ function render(data) {
         stat_bar.setAttribute("aria-valuemin", "0");
         stat_bar.setAttribute("aria-valuemax", "100");
         pokemon_stat_bar.append(stat_bar);
-         showMorePokemon();
+       
       });
     });
 
@@ -149,18 +149,14 @@ function render(data) {
     divBody.append(p, divImg, h3Name, abilities, badge, pokemon_stat_bar);
     div.append(divBody);
     main.appendChild(div);
+
   });
+
 }
 
 function showMorePokemon() {
-  const end = Math.min(displayedCount + pageSize, pokemon.length);
-
-  for (let i = displayedCount; i < end; i++) {
-    const row = document.createElement("p");
-    row.textContent = pokemon[i].name;
-    container.appendChild(row);
-  }
-
+    const end = Math.min(displayedCount + pageSize, pokemon.length);
+  render(pokemon.slice(displayedCount, end));
   displayedCount = end;
 
   loadMoreButton.disabled = displayedCount >= pokemon.length;
@@ -183,8 +179,10 @@ let getData = async () => {
     // * jsonify the promise
     // * this return a promise too so need to add await too
     let parsed_data = data.results;
+    pokemon = parsed_data;
+    showMorePokemon();
     // * seperate HTML elements from data fetching
-    render(parsed_data);
+  /*   render(parsed_data); */
        
     return parsed_data;
   } catch (err) {
