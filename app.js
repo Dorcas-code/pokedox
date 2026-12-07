@@ -117,6 +117,7 @@ function render(data) {
         stat_bar.setAttribute("aria-valuemin", "0");
         stat_bar.setAttribute("aria-valuemax", "100");
         pokemon_stat_bar.append(stat_bar);
+         showMorePokemon();
       });
     });
 
@@ -184,7 +185,7 @@ let getData = async () => {
     let parsed_data = data.results;
     // * seperate HTML elements from data fetching
     render(parsed_data);
-        showMorePokemon();
+       
     return parsed_data;
   } catch (err) {
     handleError(err);
@@ -242,5 +243,5 @@ function getPokemonTypeColor(typeName) {
 }
 
 loadMoreButton.addEventListener("click", showMorePokemon);
-loadPokemon();
+
 
