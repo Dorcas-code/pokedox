@@ -219,38 +219,4 @@ function getPokemonTypeColor(typeName) {
   if (!typeName) return "#68A090"; // fallback color
   return typeColors[typeName.toLowerCase()] || "#68A090";
 }
-/* 
-let parsed_data = getData();
-show_data.innerHTML = `<p>${parsed_data}</p>`; */
 
-/* 
-    ? Challenge
-    * parse thru the data
-    * build blocks that display the following:
-        * name
-        * description
-        * updated date
-        * recent issues
-    ! SPICEY MODE
-    * add an input field and a button
-    * as you type, the search removes all irrelvant blocks
-*/
-/* let show_data = document.querySelector("#show_data");
-let show_data_recentIssues = document.querySelector("#show_data_recentIssues");
-let html = "";
-let render = async () => {
-  let parsed_data = await getData();
-  let parsed_issue = parsed_data.recentIncidentBriefs;
-
-  show_data.innerHTML = `<p>name: ${parsed_data.name}</p><p> description: ${parsed_data.description}</p><p>  updated date: ${
-    parsed_data.updatedAt
-  }</p>`;
-
-  (parsed_issue.forEach((n, index) => {
-    html += `<p> issue ${index} : ${n.name}</p>`;
-  }),
-    (show_data_recentIssues.innerHTML = html));
-};
-
-render();
- */
