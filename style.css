@@ -34,6 +34,7 @@ main {
 #load-more {
   width:300px;
   min-width:300px;
+  max-width:300px;
   padding: 16px;
       background-color: #30a7d7 !important;
     color: #fff !important;
@@ -54,4 +55,23 @@ main {
 
 #load-more[disabled] {
   background-color: #eaeaea !important;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1 1 auto;
+ 
+}
+
+.card.item-container.my-2.mx-2 {
+    min-width: 330px;
+    display: flex;
+    justify-content: center;
+}
+
+.progress{
+  min-width:300px
 }
