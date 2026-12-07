@@ -76,8 +76,8 @@ main {
   min-width:300px
 }
 
-.button_container{
-  display:flex;
-  justify-content: center;
-  align-content:center;
+.button_container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
