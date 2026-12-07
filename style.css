@@ -75,3 +75,9 @@ main {
 .progress{
   min-width:300px
 }
+
+.button_container{
+  display:flex;
+  justify-content: center;
+  align-content:center;
+}
