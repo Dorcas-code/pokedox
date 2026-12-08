@@ -105,7 +105,8 @@ main {
 
 @media (max-width: 480px) {
         .input-group {
-    max-width: 300px;
+    min-width: 300px;
+    width:100%;
   }
 
 }
