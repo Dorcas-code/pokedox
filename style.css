@@ -81,3 +81,14 @@ main {
     display: flex;
     justify-content: center;
 }
+
+.input-group {
+  max-width: 1440px;
+}
+
+@media (max-width: 480px) {
+        .input-group {
+    max-width: 300px;
+  }
+
+}
