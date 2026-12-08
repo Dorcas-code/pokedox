@@ -24,7 +24,7 @@
 let url = "https://pokeapi.co/api/v2/pokemon?limit=100000&offset=0/";
 const container = document.getElementById("card-container");
 const loadMoreButton = document.getElementById("load-more");
-const pageSize = 9;
+const pageSize = 32;
 let pokemon = [];
 let displayedCount = 0;
 
