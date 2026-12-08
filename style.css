@@ -83,7 +83,12 @@ main {
 }
 
 .input-group {
-  max-width: 1440px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-items: center;
+
 }
 
 @media (max-width: 480px) {
